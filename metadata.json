@@ -1,0 +1,6 @@
+{
+  "name": "Humor Log",
+  "description": "Your side project to track your daily humor encounters, gameplay, and progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
