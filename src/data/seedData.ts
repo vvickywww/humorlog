@@ -1,22 +1,8 @@
-import {
-  DiaryEntry,
-  GameplayRecord,
-  LearnerProfile,
-} from '../types/humor';
+import coffeePunImg from '../assets/images/diary_coffee_pun_1797275460225.jpg';
+import rainySarcasmImg from '../assets/images/diary_rainy_sarcasm_1797275461358.jpg';
+import { DiaryEntry, GameplayRecord } from '../types/humor';
 
-export const DEFAULT_USER_ID = 'learner_minji';
-
-export const SEED_PROFILES: LearnerProfile[] = [
-  {
-    id: DEFAULT_USER_ID,
-    name: 'Min-Ji Park',
-    nativeLanguage: 'Korean',
-    city: 'Seattle, WA',
-    learningNote:
-      'Practicing casual American small talk, deadpan delivery, and pop-culture references with roommates.',
-    createdAt: '2026-11-20T18:00:00.000Z',
-  },
-];
+export const DEFAULT_USER_ID = 'learner_default';
 
 // 12 realistic fictional gameplay encounters across 5 game sessions
 export const SEED_GAMEPLAY_RECORDS: GameplayRecord[] = [
@@ -223,7 +209,7 @@ export const SEED_DIARY_ENTRIES: DiaryEntry[] = [
     locationOrContext: 'Neighborhood Coffee Shop · Capitol Hill',
     originalQuote:
       'I apologized for ordering slowly and the barista smiled and said, "Take your time—decaf decisions shouldn’t be rushed, or you’ll have a latte regrets."',
-    imageUrl: '/src/assets/images/diary_coffee_pun_1797275460225.jpg',
+    imageUrl: coffeePunImg,
     humorType: 'Pun',
     initialInterpretation:
       'At first I just heard "a lot of regrets", then realized she swapped "lot of" with "latte"!',
@@ -263,7 +249,7 @@ export const SEED_DIARY_ENTRIES: DiaryEntry[] = [
     locationOrContext: 'Rainy Walk Outside the Corner Café',
     originalQuote:
       'A cyclist splashed past a puddle right as my friend opened her broken umbrella and she deadpanned, "Well, at least my shoes needed a bath."',
-    imageUrl: '/src/assets/images/diary_rainy_sarcasm_1797275461358.jpg',
+    imageUrl: rainySarcasmImg,
     humorType: 'Sarcasm',
     initialInterpretation:
       'Because of the gameplay cards on deadpan tone, I didn’t take it literally at all—I knew she was turning frustration into dry humor.',

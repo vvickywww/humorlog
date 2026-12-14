@@ -25,15 +25,6 @@ export type HintType = (typeof HINT_TYPES)[number];
 
 export type ConfidenceScale = 1 | 2 | 3 | 4 | 5;
 
-export interface LearnerProfile {
-  id: string;
-  name: string;
-  nativeLanguage: string;
-  city: string;
-  learningNote: string;
-  createdAt: string;
-}
-
 export interface GameplayRecord {
   id: string;
   userId: string;

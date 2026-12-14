@@ -9,6 +9,7 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
+import heroJokeARoundImg from '../assets/images/hero_joke_a_round_deck_1797276024967.jpg';
 import {
   COMPREHENSION_LEVELS,
   CONFIDENCE_LABELS,
@@ -207,7 +208,7 @@ export const GameplayTracker: React.FC<GameplayTrackerProps> = ({
         <div className="lg:col-span-5">
           <div className="h-full min-h-[190px] max-h-[230px] rounded-2xl overflow-hidden border border-[#E4E4E7] bg-[#F4F4F5]">
             <img
-              src="/src/assets/images/hero_joke_a_round_deck_1797276024967.jpg"
+              src={heroJokeARoundImg}
               alt="Illustration of the Joke A Round card deck beside a white notebook and black pen"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover"
